@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-04T20:51:05.230603+00:00",
+  "updated": "2026-12-05T07:45:56.040311+00:00",
   "shows": {
     "quirks": {
-      "title": "Building a neutrino telescope deep in the Pacific, and more",
-      "audio_url": "https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_QUIRKSAIO_P/media/quirksaio/quirksaio-I2FMEmhk-20261127.mp3",
-      "published": "Fri, 27 Nov 2026 15:10:00 EST",
-      "duration": "00:54:47"
+      "title": "Cracking a 300-million year old eggshell mystery, and more",
+      "audio_url": "https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_QUIRKSAIO_P/media/quirksaio/quirksaio-8WCU4hbr-20261204.mp3",
+      "published": "Fri, 04 Dec 2026 18:10:00 EST",
+      "duration": "00:54:09"
     },
     "whitecoat": {
       "title": "Better care, shorter waits: An ER champion’s mission",
-      "audio_url": "https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_WHITECOAT_P/media/whitecoat/whitecoat-eP31GFmS-20261204.mp3",
+      "audio_url": "https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_WHITECOAT_P/media/whitecoat/whitecoat-I5bwBQmY-20261204.mp3",
       "published": "Fri, 04 Dec 2026 00:10:00 EST",
       "duration": "00:26:39"
     },
     "ideas": {
-      "title": "How math and literature are unexpectedly connected",
-      "audio_url": "https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_IDEAS_P/media/ideas/ideas-2GugJ9LA-20261203.mp3",
-      "published": "Thu, 03 Dec 2026 17:10:00 EST",
-      "duration": "00:54:09"
+      "title": "How port cities like Singapore shaped the world",
+      "audio_url": "https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_IDEAS_P/media/ideas/ideas-4GbvFOUp-20261204.mp3",
+      "published": "Fri, 04 Dec 2026 17:10:00 EST",
+      "duration": "00:54:07"
     }
   },
   "errors": {}
