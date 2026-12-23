@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T13:49:25.942303+00:00",
+  "updated": "2026-12-23T22:56:23.176951+00:00",
   "shows": {
     "quirks": {
       "title": "Food, space-time and dying brains. It’s our holiday book show!",
@@ -8,16 +8,16 @@
       "duration": "00:54:09"
     },
     "whitecoat": {
-      "title": "Teaching the 'secret language of medicine'",
-      "audio_url": "https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_WHITECOAT_P/media/whitecoat/whitecoat-m6x45uNu-20261218.mp3",
-      "published": "Fri, 18 Dec 2026 07:10:00 EST",
-      "duration": "00:26:39"
+      "title": "The Canadian doctor who made birthing care better",
+      "audio_url": "https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_WHITECOAT_P/media/whitecoat/whitecoat-IoKn4Te0-20261223.mp3",
+      "published": "Wed, 23 Dec 2026 00:10:00 EST",
+      "duration": "00:26:42"
     },
     "ideas": {
-      "title": "Root, branch, prune, gnarl: living and thinking like a tree",
-      "audio_url": "https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_IDEAS_P/media/ideas/ideas-845WT548-20261222.mp3",
-      "published": "Tue, 22 Dec 2026 17:10:00 EST",
-      "duration": "00:54:09"
+      "title": "Jazz fan or not, you've probably heard this musician play",
+      "audio_url": "https://mgln.ai/e/12/cbc.mc.tritondigital.com/CBC_IDEAS_P/media/ideas/ideas-R7v2R815-20261223.mp3",
+      "published": "Wed, 23 Dec 2026 17:10:00 EST",
+      "duration": "00:54:07"
     }
   },
   "errors": {}
